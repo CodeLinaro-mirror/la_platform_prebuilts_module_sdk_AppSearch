@@ -1,0 +1,10 @@
+// Signature format: 6.0
+// - style=java
+package android.app.appsearch {
+
+  public class AppSearchManagerFrameworkInitializer {
+    method public static void initialize();
+  }
+
+}
+
